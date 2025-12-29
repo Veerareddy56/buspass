@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+</body><form>
+    <div class="some">
+    <fieldset style="background-color:rgb(116, 185, 203);">
+        <center><img src="https://tgsrtcpass.com/images/Tsrtc_new_logo.jpg" height="50px" width="50px"></center>
+       <center><p style="color: blue;"> STATE ROAD TRANSPORT CORPORATION</p></center>
+       <center><b>GENERAL BUS PASS APPLICATION</b></center>
+    </fieldset>
+    </div>
+    <fieldset>
+    <legend style="background-color: rgb(58, 58, 184);color: aliceblue;">Applicant Details</legend>
+    <label for="name">Name:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" id="name" name="Name" required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="fname">Father's/Guardian's Name:</label>
+    <input type="text" id="fname" name="Father Name"required><br><br>
+    <label for="dob">Date of Birth:</label>&nbsp;
+    <input type="datetime" id="dob" name="DOB"required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="gender">Gender:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="radio" id="male" name="Gender" value="Male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="Gender" value="Female">
+    <label for="female">Female</label><br><br>
+    <label for="age">Age as on:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="tel" id="age" name="Age" required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="adhar">Aadhaar No:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="tel" id="adhar" name="AadharNo" required><br><br>
+    <label for="watsupno">WhatsApp No:</label>
+    <input type="tel" id="watsupno" name="WhatsApp No" required pattern="[6-9][0-9]{9}">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="email">Email-id:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="email" id="email" name="Email" required ><br><br>
+    <label for="photo">Photo:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="file" id="photo" name="Photo" file accept="JPEG" required>
+</fieldset>
+<fieldset>
+    <legend style="background-color: rgb(58, 58, 184);color: aliceblue;">Residential Address</legend>
+    <label for="address">Address:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <textarea name="Address" id="address" required></textarea>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="district">District:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <select name="District" id="district" required>
+        <option value="" selected disabled>---Select---</option>
+        <option value="">ADILABAD</option>
+        <option value="">KARIMNAGAR</option>
+        <option value="">KHAMMAM</option>
+        <option value="">MAHABUBNAGAR</option>
+        <option value="">MEDAK</option>
+        <option value="">NALGONDA</option>
+        <option value="">NIZAMABAD</option>
+        <option value="">RANGAREDDY</option>
+        <option value="">WARANGAL</option>
+
+    </select><br><br>
+    <label for="Mandal">Mandal:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" id="Mandal" name="Mandal" required>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <label for="village">Village:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="text" id="village" name="Village" required><br><br>
+    <label for="pincode">Pincode:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <input type="tel" id="pincode" name="Pincode" required>
+
+</fieldset>
+<fieldset>
+    <legendstyle="background-color: rgb(58, 58, 184);color: aliceblue;">Pass Type Details</legend>
+    <label for="district">District:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <select name="District" id="district" required>
+        <option value="" selected disabled>---Select---</option>
+        <option value="">ADILABAD</option>
+        <option value="">KARIMNAGAR</option>
+        <option value="">KHAMMAM</option>
+        <option value="">MAHABUBNAGAR</option>
+        <option value="">MEDAK</option>
+        <option value="">NALGONDA</option>
+        <option value="">NIZAMABAD</option>
+        <option value="">RANGAREDDY</option>
+        <option value="">WARANGAL</option>
+
+    </select><br><br>
+    <label for="passtype">Pass Type:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <select name="Pass Type" id="passtype" required>
+        <option value="" selected disabled>---Select---</option>
+        <option value="">MONTHLY SEASON TICKET EXP</option>
+        <option value="">MONTHLY SEASON TICKET PLVG</option>
+    </select>
+</fieldset>
+<fieldset>
+    <legend style="background-color: rgb(58, 58, 184);color: aliceblue;">Mode of Payment&Pass Collection</legend>
+    <label for="paymentmode">Payment Mode:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <select name="Payment Mode" id="paymentmode" required>
+        <option value=""selected disabled>Select Payment Mode</option>
+        <option value="">Payment at Counter</option>
+    </select><br><br>
+    <label for="Center">Center at Which You<br> Want to Collect Pass:</label>
+    <select name="Center" id="Center" required>
+        <option value="" selected disabled>---Select---</option>
+    </select>
+    
+</fieldset><br>
+<center><img src="data:image/jpeg;base64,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 "><img src="https://tgsrtcpass.com/images/reload.png"height="40px"width="40px"></center><br>
+<center><input type="text" name="captcha"></center><br>
+<center><button style="background-color: rgb(221, 138, 138);">submit</button></center>
+</form>
+</body>
+</html>
